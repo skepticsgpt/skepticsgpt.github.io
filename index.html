@@ -28,7 +28,7 @@
 <body>
 <main>
 <h1>SkepticsGPT Privacy Policy</h1>
-<p class="meta">Version 1.3 · Effective 18 October 2026</p>
+<p class="meta">Version 1.4 · Effective 21 December 2026</p>
 
 <p>This policy explains what the SkepticsGPT Android app (package
 <code>com.el.skepticsgpt</code>) collects, why, who receives it, how long we
@@ -56,8 +56,8 @@ controller about your data or your rights, email
 <thead><tr><th>Information</th><th>Why we use it</th></tr></thead>
 <tbody>
 <tr><td><strong>Account details</strong>: your email address, display
-name, and the sign-in method you choose (email and password, Google, or
-Facebook), handled by Firebase Authentication</td>
+name, and the sign-in method you choose (email and password, Google,
+Facebook, or Microsoft), handled by Firebase Authentication</td>
 <td>To create your account, sign you in, and send verification or
 password-reset emails you ask for</td></tr>
 <tr><td><strong>Profile and preferences</strong>: display name, analysis
@@ -95,9 +95,12 @@ version, device model, and approximate location. See
 model, and random installation IDs. See
 <a href="#crash-reports">Crash reports</a></td>
 <td>To find and fix crashes</td></tr>
-<tr><td><strong>Feedback</strong> you choose to give, such as "Was this
-helpful?"</td>
-<td>To improve analyses</td></tr>
+<tr><td><strong>Feedback</strong> you choose to give: "Was this
+helpful?" answers, and messages you send from "Send feedback" with their
+category, the app version, and its language. A result's summary is
+included only if you choose to attach it</td>
+<td>To answer you and improve the app. We never use feedback to train AI
+models</td></tr>
 </tbody>
 </table>
 </div>
@@ -120,7 +123,7 @@ our server logs.</li>
 <li>We do not scrape social media or read content from other apps.</li>
 </ul>
 
-<h2>AI processing</h2>
+<h2 id="ai-processing">AI processing</h2>
 <p>To analyze text, our servers on Google Cloud send it to OpenAI's API.
 We send requests with storage turned off, so OpenAI does not keep them for
 later retrieval, and under OpenAI's API terms it does not train its models
@@ -210,6 +213,9 @@ Meta then receives what it needs to sign you in, such as your Facebook
 login and basic device details, under Facebook's own terms. At other times
 the app sends Meta nothing. It turns off the automatic app events in
 Facebook's software, and it never sends Meta your advertising ID.</li>
+<li><strong>Microsoft</strong>, only when you choose to sign in with
+Microsoft. Microsoft then receives what it needs to sign you in, under its
+own terms.</li>
 <li>Authorities, if the law requires it, or to protect the rights and
 safety of users and the service.</li>
 </ul>
@@ -222,8 +228,13 @@ contractual clauses.</p>
 <li>Saved analyses: 30 days, or until you delete them.</li>
 <li>Pending analysis records: deleted about 30 days after they finish.</li>
 <li>Account, profile, token, purchase, and ad-reward records: while your
-account exists. After you delete your account, we keep financial records
-only as long as tax, accounting, or fraud-prevention law requires.</li>
+account exists. When you delete your account, saved analyses go at once and
+the rest after a 14-day undo period. We keep token and purchase records
+without your name, email, or account ID, only as long as tax, accounting,
+or fraud-prevention law requires, and a deletion marker keyed by a one-way
+code for 24 months. See
+<a href="/delete-account/">Delete your SkepticsGPT account</a>.</li>
+<li>Feedback messages: 180 days, or until you delete your account.</li>
 <li>App usage analytics: up to 2 months after you last use the app, the
 Google Analytics default.</li>
 <li>Crash reports: 90 days.</li>
@@ -241,9 +252,12 @@ usage analytics" in Profile, under Privacy &amp; transparency.</li>
 reports" in the same place.</li>
 <li><strong>Access, correction, export, and deletion.</strong> You can
 edit your display name in the app. To get a copy of your data or delete
-your account and its data, email us from the address on your account. We
-answer within 30 days. Uninstalling the app does not delete your
-account.</li>
+your account, open Profile, tap "Open Privacy Center" under Privacy &amp;
+transparency, and choose "Download your data" or "Delete your account".
+You can also email us from the address on your account; we answer within
+30 days. <a href="/delete-account/">Delete your SkepticsGPT account</a>
+explains both ways and what we keep. Uninstalling the app does not delete
+your account.</li>
 <li>Depending on where you live, including the EEA, the UK, and US states
 such as California, you may also have the right to object to or restrict
 processing, to withdraw consent, and to complain to your data protection
